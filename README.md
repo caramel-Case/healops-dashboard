@@ -72,7 +72,7 @@ kubectl port-forward service/healops-dashboard-svc 8501:8501
 
 ---
 
-## ⚠️ 자주 나오는 오류
+## errors
 
 | 오류 | 원인 | 해결 |
 |---|---|---|
