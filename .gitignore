@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 생성 데이터 (fetch_nvd_data.py로 재생성 가능)
+nvd_data.json
+
+# Vagrant / VirtualBox
+.vagrant/
+join-command.sh
+
+# 기타
+*.log
+.DS_Store

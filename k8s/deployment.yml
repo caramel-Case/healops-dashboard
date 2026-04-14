@@ -1,0 +1,37 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: healops-dashboard
+  labels:
+    app: healops-dashboard
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: healops-dashboard
+  template:
+    metadata:
+      labels:
+        app: healops-dashboard
+    spec:
+      containers:
+      - name: dashboard
+        image: msmw1111/healops-dashboard:latest
+        ports:
+        - containerPort: 8501
+        env:
+        - name: PYTHONUNBUFFERED
+          value: "1"
+        readinessProbe:
+          httpGet:
+            path: /
+            port: 8501
+          initialDelaySeconds: 10
+          periodSeconds: 5
+        resources:
+          requests:
+            memory: "256Mi"
+            cpu: "250m"
+          limits:
+            memory: "512Mi"
+            cpu: "500m"

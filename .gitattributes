@@ -1,0 +1,5 @@
+# 스크립트는 항상 LF 유지 (Windows에서 CRLF 자동 변환 방지)
+scripts/*.sh text eol=lf
+Vagrantfile   text eol=lf
+k8s/*.yml     text eol=lf
+*.sh          text eol=lf
